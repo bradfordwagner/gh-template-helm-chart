@@ -1,0 +1,13 @@
+name: helm-tags
+on:
+  push:
+    tags:
+      - '*'
+jobs:
+  helm:
+    uses: bradfordwagner/gh-template-lib/.github/workflows/helm.yml@9259ef1c76da864475b54c6f34e03973c712ef21 # unreleased, repin to 0.4.0
+    permissions:
+      contents: read
+      packages: write
+    with:
+      version: ${{ github.ref_name }}
