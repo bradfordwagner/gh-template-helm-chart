@@ -5,7 +5,7 @@ on:
       - '*'
 jobs:
   helm:
-    uses: bradfordwagner/gh-template-lib/.github/workflows/helm.yml@9259ef1c76da864475b54c6f34e03973c712ef21 # unreleased, repin to 0.4.0
+    uses: bradfordwagner/gh-template-lib/.github/workflows/helm.yml@cd98bbf33ce00f7363e397ccad9d46cc24d06fe4 # unreleased, repin to 0.4.0
     permissions:
       contents: read
       packages: write
